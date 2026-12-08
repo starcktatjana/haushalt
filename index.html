@@ -643,6 +643,7 @@ function applyRemote(k,j){try{const o=JSON.parse(j);if(!o||typeof o!=='object')r
  last[k]=j;saveLast();S.own=S.own||[];S.adj=S.adj||{};S.prep=S.prep||{};S.att=S.att||{};S.ev=S.ev||[];S.nope=S.nope||[];S.todo=S.todo||[];S.names=S.names||{a:'Ich',b:'Partner',k:'Kind'};S.quick=S.quick||['Fischstäbchen mit Spinat','Tiefkühlpizza','Fertiggericht','Reste essen','Auswärts essen'];idx();try{localStorage.setItem('haushalt-v1',JSON.stringify(S))}catch(e){}
  render();if(sh&&['rec','pick','menu'].includes(sh.kind)&&!SH.hidden&&(sh.kind!=='rec'||RB[sh.r]))openSheet(sh.kind);if(cm&&RB[cm.r])cmShow()}
 async function pull(){const {data,error}=await sbc.from('docs').select('k,j').eq('household_id',HH.id);if(error)throw error;
+ sbc.from('members').select('user_id,name').eq('household_id',HH.id).then(({data:ms})=>{if(ms){MEM=ms;if(!Object.keys(dirty).length)syncNote(onlineTxt())}});
  const got={};(data||[]).forEach(r=>got[r.k]=r.j);
  for(const k in PARTS){if(got[k]!=null&&!dirty[k]&&!writing[k]&&wq[k]==null){if(got[k]!==last[k])applyRemote(k,got[k])}}
  ready=true;if(rollWeek())save();
