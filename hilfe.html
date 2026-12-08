@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Haushalt: Anleitung</title><meta name="theme-color" content="#d9452b">
+<style>:root{color-scheme:light dark;--tom:#d9452b;--card:light-dark(#f7f2ee,#221c18);--mute:light-dark(#6c5f57,#b5a89e)}
+body{margin:0;font:17px/1.5 -apple-system,system-ui,sans-serif;background:light-dark(#fff,#16120f);color:light-dark(#241a15,#f4ede8)}
+header{background:var(--tom);color:#fff;padding:calc(16px + env(safe-area-inset-top)) 20px 18px}header h1{margin:0;font-size:30px}header a{color:#fff}
+main{max-width:620px;margin:0 auto;padding:8px 20px 60px}h2{margin:28px 0 6px;color:var(--tom)}ol{padding-left:22px}li{margin:8px 0}
+.box{background:var(--card);border-radius:12px;padding:10px 14px;margin:10px 0}.m{color:var(--mute);font-size:15px}b.k{background:var(--card);border-radius:6px;padding:0 5px}
+table{border-collapse:collapse;width:100%;margin:6px 0}td{border-bottom:1px solid light-dark(#ebe2db,#372d27);padding:6px 4px;vertical-align:top}</style></head>
+<body><header><h1>Anleitung</h1><a href="./#heute">← zurück zur App</a></header><main>
+
+<h2 id="installieren">1. App auf den Home-Bildschirm</h2>
+<ol><li>Die App-Adresse in <b>Safari</b> öffnen.</li>
+<li>Unten auf das Teilen-Symbol tippen (Quadrat mit Pfeil nach oben). Bei manchen iPhones zuerst auf die drei Punkte „⋯“.</li>
+<li>„Zum Home-Bildschirm“ wählen, dann „Hinzufügen“.</li>
+<li>Ab jetzt die App immer über das neue Symbol „Haushalt“ öffnen, nicht über Safari. Sie startet dann bildschirmfüllend wie eine normale App.</li></ol>
+
+<h2 id="anmelden">2. Anmelden</h2>
+<ol><li><b>Wer zuerst startet</b>: „Neu anlegen“, Namen, E-Mail und ein Passwort (mind. 8 Zeichen) eingeben. Eine Bestätigungs-Mail gibt es nicht.</li>
+<li>In der App oben rechts auf <b>⋯</b> tippen. Dort steht der <b>Einladungscode</b>.</li>
+<li><b>Der Partner</b> installiert die App genauso, tippt „Beitreten“ und gibt Namen, eigene E-Mail, eigenes Passwort und den Code ein.</li>
+<li>Ab dann seht ihr beide dieselben Daten. Änderungen erscheinen beim anderen nach ein, zwei Sekunden.</li></ol>
+
+<h2 id="kalender">3. Familienkalender im iPhone-Kalender</h2>
+<ol><li>In der App oben rechts auf <b>⋯</b>, dann „Kalender abonnieren“.</li>
+<li>Das iPhone fragt „Kalenderabonnement hinzufügen?“: „Abonnieren“, dann oben rechts „Hinzufügen“.</li>
+<li>Der Kalender heißt „Familie (Haushalt)“ und zeigt eure Termine und To-dos mit Datum. Das iPhone holt Änderungen etwa stündlich.</li></ol>
+<p class="m">Das Abo ist nur zum Ansehen. Neue Termine tragt ihr in der App ein.</p>
+
+<h2 id="siri">4. Siri: „Hey Siri, auf die Liste“</h2>
+<p>Dafür baut jeder von euch einmal einen Kurzbefehl. Dauert etwa 5 Minuten.</p>
+<div class="box">Vorher in der App unter <b>⋯</b> → „Siri-Kurzbefehle“ die <b>Adresse</b> kopieren. Den <b>Schlüssel</b> kopierst du in Schritt 6.</div>
+<ol>
+<li>Die App <b>Kurzbefehle</b> öffnen (ist auf jedem iPhone, sonst im App Store laden).</li>
+<li>Oben rechts auf <b>+</b> tippen.</li>
+<li>Auf „Aktion hinzufügen“ tippen, oben „<b>Text diktieren</b>“ suchen und antippen.</li>
+<li>Unten im Suchfeld „<b>Inhalte von URL abrufen</b>“ suchen und antippen.</li>
+<li>In der neuen Aktion auf das blaue „URL“ tippen und die kopierte Adresse einsetzen (lange drücken, „Einsetzen“).</li>
+<li>Auf den kleinen Pfeil <b>›</b> in der Aktion tippen. Dann:
+ <ul><li><b>Methode</b>: POST</li>
+ <li><b>Anfragetext</b>: JSON</li>
+ <li>Dreimal „Neues Feld hinzufügen“ → „Text“:
+ <table><tr><td><b>Schlüssel</b></td><td><b>Wert</b></td></tr>
+ <tr><td><b class="k">t</b></td><td>der Schlüssel aus der App (in der App kopieren, hier einsetzen)</td></tr>
+ <tr><td><b class="k">text</b></td><td>ins Feld tippen, über der Tastatur „<b>Diktierter Text</b>“ antippen</td></tr>
+ <tr><td><b class="k">ziel</b></td><td><b class="k">liste</b></td></tr></table></li></ul></li>
+<li>Noch eine Aktion: „<b>Text sprechen</b>“ suchen und antippen. Es sollte automatisch „Inhalte von URL“ darin stehen.</li>
+<li>Oben auf den Namen tippen, „Umbenennen“ und „<b>Auf die Liste</b>“ eingeben. Fertig.</li>
+</ol>
+<p><b>Ausprobieren:</b> „Hey Siri, auf die Liste“, warten, dann „zwei Liter Milch und Windeln“. Siri antwortet „… steht auf der Einkaufsliste“. Windeln landen von selbst auf der Drogerie-Liste.</p>
+<p class="m">Die Einträge erscheinen in der App, sobald einer von euch sie das nächste Mal öffnet (oder sofort, wenn sie gerade offen ist).</p>
+
+<h3>Weitere Kurzbefehle (gleich bauen, nur „ziel“ und Name ändern)</h3>
+<table><tr><td><b>Name</b></td><td><b>ziel</b></td><td><b>Beispiel</b></td></tr>
+<tr><td>Neues To-do</td><td><b class="k">todo</b></td><td>„Hey Siri, neues To-do“ → „Kinderarzt anrufen“</td></tr>
+<tr><td>In den Vorrat</td><td><b class="k">vorrat</b></td><td>„Hey Siri, in den Vorrat“ → „zwei Packungen Reis“</td></tr></table>
+<p class="m">Tipp: Einen fertigen Kurzbefehl kannst du über „Teilen“ an deinen Partner schicken. Dort muss nichts geändert werden, der Schlüssel ist für euch beide gleich.</p>
+
+<h2>Wenn etwas nicht klappt</h2>
+<ul><li>Oben in der App unter dem Titel steht, ob ihr verbunden seid. „Offline“ heißt: Änderungen werden nachgereicht, sobald wieder Internet da ist.</li>
+<li>Passwort vergessen? Kurz Bescheid sagen, es lässt sich zurücksetzen.</li></ul>
+</main></body></html>
