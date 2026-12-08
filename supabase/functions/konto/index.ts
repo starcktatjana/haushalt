@@ -1,6 +1,7 @@
 import { createClient } from "npm:@supabase/supabase-js@2";
 const CORS = { "Access-Control-Allow-Origin": "*", "Access-Control-Allow-Headers": "authorization, x-client-info, apikey, content-type", "Access-Control-Allow-Methods": "POST, OPTIONS" };
 const out = (o: unknown, s = 200) => new Response(JSON.stringify(o), { status: s, headers: { ...CORS, "Content-Type": "application/json" } });
+const TEST = "MAG76U"; // alter Test-Haushalt, zählt nicht
 const code6 = () => { const a = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789"; let s = ""; const b = crypto.getRandomValues(new Uint8Array(6)); for (const x of b) s += a[x % a.length]; return s; };
 Deno.serve(async (req) => {
   if (req.method === "OPTIONS") return new Response("ok", { headers: CORS });
@@ -12,13 +13,14 @@ Deno.serve(async (req) => {
   const sb = createClient(Deno.env.get("SUPABASE_URL")!, Deno.env.get("SUPABASE_SERVICE_ROLE_KEY")!, { auth: { persistSession: false } });
   let hid: string;
   if (action === "create") {
-    const { count } = await sb.from("households").select("id", { count: "exact", head: true });
+    const { count } = await sb.from("households").select("id", { count: "exact", head: true }).neq("code", TEST);
     if ((count ?? 0) > 0) return out({ error: "Es gibt schon einen Haushalt. Bitte mit dem Einladungscode beitreten." }, 409);
     const { data, error } = await sb.from("households").insert({ code: code6() }).select("id").single();
     if (error) return out({ error: "Haushalt konnte nicht angelegt werden." }, 500);
     hid = data.id;
   } else if (action === "join") {
     const code = String(b.code || "").trim().toUpperCase();
+    if (code === TEST) return out({ error: "Dieser Einladungscode passt nicht." }, 403);
     const { data } = await sb.from("households").select("id").eq("code", code).maybeSingle();
     if (!data) return out({ error: "Dieser Einladungscode passt nicht." }, 403);
     const { count } = await sb.from("members").select("user_id", { count: "exact", head: true }).eq("household_id", data.id);
