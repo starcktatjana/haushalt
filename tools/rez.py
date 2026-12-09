@@ -294,3 +294,97 @@ r('griessbrei','Grießbrei mit Beeren',15,'#ecd7a6',
  ['Milch, Grieß und Zucker in den Mixtopf, [8 Min./90°C/Stufe 3].','Beeren in einem kleinen Topf auftauen und kurz aufkochen.','Grießbrei mit Beeren servieren.'],
  ['Milch aufkochen, Grieß einrühren, unter Rühren 5 Minuten quellen lassen, Zucker zugeben.','Beeren kurz erhitzen.','Zusammen servieren.'],
  k='Zucker weglassen, die Beeren süßen.',sw=1)
+# ---------- 09.12. nachmittags: 20 weitere (Hähnchenbrust / Rinderhack), keine Suppen ----------
+r('haehnchenbrokkolireis','Hähnchen-Brokkoli-Reispfanne',25,'#6f9a3e',
+ [['Hähnchenbrust',400,'g'],['Basmatireis',250,'g'],['Brokkoli',400,'g'],['Karotte',1,'Stk'],['Frühlingszwiebeln',1,'Bund'],['Sojasauce',20,'ml'],['Olivenöl',20,'ml']],
+ ['500 g Wasser in den Mixtopf, Reis im Garkörbchen einhängen, Brokkoliröschen und Karottenscheiben in den Varoma, [20 Min./Varoma/Stufe 1].','Hähnchen in Streifen in einer Pfanne in Öl goldbraun braten.','Reis und Gemüse zugeben, mit Frühlingszwiebeln und etwas Sojasauce mischen.'],
+ ['Reis kochen.','Hähnchenstreifen in Öl braten, Brokkoli und Karotte zugeben, mit etwas Wasser 5 Minuten zugedeckt garen.','Reis untermischen, mit Frühlingszwiebeln und Sojasauce abschmecken.'],
+ k='Kinderportion vor der Sojasauce abnehmen, Brokkoli weich garen.')
+r('haehnchenparika','Paprika-Rahm-Hähnchen mit Nudeln',30,'#d0502f',
+ [['Hähnchenbrust',500,'g'],['Nudeln',400,'g'],['Paprika',2,'Stk'],['Zwiebel',1,'Stk'],['Sahne',200,'ml'],['Tomatenmark',20,'g'],['Gemüsebrühe',150,'ml'],['Olivenöl',15,'ml']],
+ ['Zwiebel [5 Sek./Stufe 5], Öl, [2 Min./120°C/Stufe 1]. Tomatenmark und 1 TL Paprika edelsüß zugeben, [1 Min./120°C/Stufe 1].','Hähnchen in Würfeln und Paprikastreifen zugeben, [5 Min./120°C/Linkslauf/Sanftrührstufe].','Sahne und Brühe zugeben, [8 Min./100°C/Linkslauf/Sanftrührstufe]. Nudeln im Topf kochen.'],
+ ['Nudeln kochen.','Hähnchenwürfel in Öl anbraten, Zwiebel und Paprika zugeben.','Tomatenmark und Paprikapulver kurz mitrösten, Sahne und Brühe angießen, 8 Minuten köcheln.'])
+r('haehnchenspinatcreme','Hähnchen in Spinat-Frischkäse-Soße mit Reis',25,'#4f8a4a',
+ [['Hähnchenbrust',500,'g'],['Basmatireis',250,'g'],['Blattspinat (TK)',300,'g'],['Frischkäse',150,'g'],['Milch',150,'ml'],['Knoblauch',1,'Zehe'],['Olivenöl',15,'ml']],
+ None,
+ ['Reis kochen.','Hähnchen in Stücken in Öl rundum anbraten, Knoblauch kurz mitbraten.','Spinat zugeben und zusammenfallen lassen, Frischkäse und Milch einrühren, 6 Minuten köcheln.','Mit Muskat abschmecken und mit Reis servieren.'])
+r('haehnchenkartoffelblech','Hähnchen-Zucchini-Kartoffeln vom Blech',45,'#d79a3a',
+ [['Hähnchenbrust',500,'g'],['Kartoffeln',900,'g'],['Zucchini',2,'Stk'],['Paprika',1,'Stk'],['Olivenöl',40,'ml'],['Naturjoghurt',150,'g'],['Knoblauch',1,'Zehe']],
+ None,
+ ['Kartoffeln in Spalten mit Öl und Paprikapulver mischen, 20 Minuten bei 200°C backen.','Hähnchenwürfel, Zucchini und Paprika in Stücken dazugeben, 20 Minuten weiterbacken.','Joghurt mit gepresstem Knoblauch verrühren und dazu servieren.'],
+ k='Kinderportion vor dem Salzen abnehmen, Knoblauch-Joghurt für das Kind ohne Knoblauch.')
+r('haehnchengyros','Hähnchen-Gyros-Pfanne mit Reis und Tzatziki',30,'#c9873a',
+ [['Hähnchenbrust',500,'g'],['Basmatireis',250,'g'],['Zwiebel',2,'Stk'],['Paprika',1,'Stk'],['Naturjoghurt',300,'g'],['Gurke',1,'Stk'],['Knoblauch',1,'Zehe'],['Olivenöl',20,'ml']],
+ ['Gurke [3 Sek./Stufe 5], ausdrücken, mit Joghurt und Knoblauch verrühren, kaltstellen.','500 g Wasser in den Mixtopf, Reis im Garkörbchen, [20 Min./100°C/Stufe 1].','Hähnchen in dünnen Streifen mit Zwiebeln, Paprika und Gyros-Gewürz in der Pfanne kräftig braten.'],
+ ['Gurke raspeln, ausdrücken, mit Joghurt und Knoblauch verrühren.','Reis kochen.','Hähnchenstreifen mit Zwiebelringen und Paprika in Öl kräftig braten, mit Oregano, Paprika und etwas Kreuzkümmel würzen.','Mit Reis und Tzatziki servieren.'],
+ k='Selbst würzen statt fertiger Gyros-Mischung (die ist salzig).')
+r('haehnchennuggets','Knusprige Hähnchen-Nuggets ohne Ei mit Ofengemüse',40,'#e0b04a',
+ [['Hähnchenbrust',500,'g'],['Naturjoghurt',150,'g'],['Cornflakes (ungezuckert)',100,'g'],['Kartoffeln',800,'g'],['Karotte',3,'Stk'],['Olivenöl',30,'ml']],
+ ['Cornflakes [5 Sek./Stufe 5] grob zerbröseln, umfüllen.','Hähnchen in Stücke schneiden, erst in Joghurt, dann in Bröseln wenden.','Mit Kartoffel- und Karottenspalten und Öl auf ein Blech, 25 Minuten bei 200°C backen.'],
+ ['Cornflakes im Gefrierbeutel zerbröseln.','Hähnchenstücke in Joghurt und dann in den Bröseln wenden.','Mit Kartoffel- und Karottenspalten und Öl 25 Minuten bei 200°C backen.'],
+ k='Ohne Ei paniert, der Joghurt hält die Brösel. Gut als Fingerfood.')
+r('haehnchenpestonudeln','Hähnchen-Nudeln mit Tomaten-Mozzarella',25,'#c8483a',
+ [['Hähnchenbrust',400,'g'],['Nudeln',400,'g'],['Tomaten',4,'Stk'],['Mozzarella',125,'g'],['Zucchini',1,'Stk'],['Olivenöl',20,'ml'],['Knoblauch',1,'Zehe']],
+ None,
+ ['Nudeln kochen.','Hähnchen in Streifen in Öl braten, Zucchiniwürfel und Knoblauch zugeben.','Tomatenwürfel kurz mitbraten, Nudeln untermischen, Mozzarella in Stücken darauf schmelzen lassen, mit Basilikum servieren.'])
+r('haehnchenerdnuss','Mildes Hähnchen-Erdnuss-Curry mit Reis',30,'#b97a3a',
+ [['Hähnchenbrust',500,'g'],['Basmatireis',250,'g'],['Erdnussmus',60,'g'],['Kokosmilch',400,'ml'],['Karotte',2,'Stk'],['Brokkoli',300,'g'],['Ingwer',10,'g'],['Olivenöl',15,'ml']],
+ ['Ingwer [3 Sek./Stufe 7], Öl, [2 Min./120°C/Stufe 1].','Kokosmilch, Erdnussmus und Karottenscheiben zugeben, [6 Min./100°C/Stufe 1].','Hähnchen in Würfeln und Brokkoliröschen zugeben, [10 Min./95°C/Linkslauf/Sanftrührstufe]. Mit Reis servieren.'],
+ ['Reis kochen.','Ingwer in Öl andünsten, Kokosmilch und Erdnussmus einrühren.','Karotten, Hähnchenwürfel und Brokkoli zugeben, 10 Minuten leise köcheln.'],
+ k='Nur cremiges Erdnussmus, keine ganzen Nüsse. Erdnuss nur geben, wenn das Kind sie schon verträgt.')
+r('haehnchensuesskartoffel','Hähnchen mit Süßkartoffelpüree und Erbsen',35,'#e2873a',
+ [['Hähnchenbrust',500,'g'],['Süßkartoffel',800,'g'],['Erbsen (TK)',300,'g'],['Butter',30,'g'],['Milch',100,'ml'],['Olivenöl',15,'ml']],
+ ['Süßkartoffel in Stücken mit Wasser in den Mixtopf, Hähnchen im Ganzen und Erbsen in den Varoma, [25 Min./Varoma/Stufe 1].','Wasser abgießen, Butter und Milch zugeben, [20 Sek./Stufe 4] pürieren.','Hähnchen in Scheiben schneiden und in der Pfanne kurz anbräunen.'],
+ ['Süßkartoffeln würfeln, 15 Minuten kochen, mit Butter und Milch zerstampfen.','Hähnchen in Öl von beiden Seiten je 6 Minuten braten, in Scheiben schneiden.','Erbsen 4 Minuten kochen und alles zusammen servieren.'])
+r('haehnchenbulgur','Orientalische Hähnchen-Bulgur-Pfanne',30,'#c99440',
+ [['Hähnchenbrust',400,'g'],['Bulgur',250,'g'],['Karotte',2,'Stk'],['Zucchini',1,'Stk'],['Zwiebel',1,'Stk'],['Gemüsebrühe',500,'ml'],['Naturjoghurt',150,'g'],['Olivenöl',20,'ml']],
+ None,
+ ['Hähnchenwürfel in Öl anbraten, Zwiebel und Karottenwürfel zugeben, mit ½ TL Kreuzkümmel und Zimt würzen.','Bulgur und Brühe zugeben, zugedeckt 10 Minuten garen.','Zucchiniwürfel zugeben, 5 Minuten fertig garen und quellen lassen, mit Joghurt servieren.'])
+# --- Rinderhack ---
+r('hackfrikadellen','Frikadellen ohne Ei mit Kartoffelpüree und Möhren',40,'#b56a3a',
+ [['Rinderhack',500,'g'],['Haferflocken',40,'g'],['Zwiebel',1,'Stk'],['Kartoffeln',900,'g'],['Karotte',4,'Stk'],['Milch',200,'ml'],['Butter',30,'g'],['Olivenöl',20,'ml']],
+ ['Kartoffeln mit Wasser in den Mixtopf, Karottenscheiben in den Varoma, [25 Min./Varoma/Stufe 1]. Abgießen, mit Butter und warmer Milch [20 Sek./Stufe 3] pürieren.','Inzwischen Hack mit Haferflocken, fein gehackter Zwiebel und 3 EL Wasser verkneten, kleine Frikadellen formen.','In Öl von jeder Seite 4 bis 5 Minuten braten.'],
+ ['Kartoffeln kochen und mit Butter und Milch zu Püree stampfen, Karotten in Scheiben garen.','Hack, Haferflocken, gehackte Zwiebel und 3 EL Wasser verkneten, kleine Frikadellen formen.','In Öl von jeder Seite 4 bis 5 Minuten braten.'],
+ k='Ohne Ei, die Haferflocken binden. Kinderportion vor dem Salzen abnehmen.',fz=1)
+r('hackzucchininudeln','Nudeln mit Hack-Zucchini-Soße',30,'#a94a30',
+ [['Rinderhack',400,'g'],['Nudeln',400,'g'],['Zucchini',2,'Stk'],['Zwiebel',1,'Stk'],['Gehackte Tomaten',400,'g'],['Frischkäse',100,'g'],['Olivenöl',15,'ml']],
+ ['Zwiebel [5 Sek./Stufe 5], Öl, [2 Min./120°C/Stufe 1]. Hack zugeben, [5 Min./120°C/Linkslauf/Stufe 1].','Zucchiniwürfel und Tomaten zugeben, [12 Min./100°C/Linkslauf/Stufe 1].','Frischkäse unterrühren. Nudeln im Topf kochen und mischen.'],
+ ['Nudeln kochen.','Hack mit Zwiebel krümelig braten.','Zucchiniwürfel und Tomaten zugeben, 12 Minuten köcheln, Frischkäse unterrühren.'],
+ fz=1)
+r('hacktacos','Hack-Tacos mit Gemüse',25,'#c4632f',
+ [['Rinderhack',400,'g'],['Weizentortillas',8,'Stk'],['Kidneybohnen',400,'g'],['Mais',150,'g'],['Paprika',1,'Stk'],['Tomaten',3,'Stk'],['Geriebener Käse',100,'g'],['Naturjoghurt',150,'g']],
+ None,
+ ['Hack krümelig braten, mit Paprikapulver und Kreuzkümmel würzen, Bohnen und Mais zugeben und erhitzen.','Paprika und Tomaten würfeln.','Tortillas erwärmen und am Tisch selbst füllen, mit Käse und Joghurt.'],
+ k='Ohne Chili, Kinderportion vor dem Salzen abnehmen. Als Fingerfood servieren.')
+r('hackkartoffelpfanne','Hack-Kartoffel-Pfanne mit Paprika',35,'#b9643a',
+ [['Rinderhack',400,'g'],['Kartoffeln',800,'g'],['Paprika',2,'Stk'],['Zwiebel',1,'Stk'],['Crème fraîche',150,'g'],['Olivenöl',20,'ml']],
+ None,
+ ['Kartoffeln würfeln, 8 Minuten vorkochen, abgießen.','Hack krümelig braten, Zwiebel und Paprika zugeben.','Kartoffeln zugeben und goldbraun mitbraten, mit Crème fraîche servieren.'])
+r('hackcannelloni','Hack-Spinat-Lasagnerollen',60,'#9f4a35',
+ [['Rinderhack',400,'g'],['Lasagneplatten',250,'g'],['Blattspinat (TK)',300,'g'],['Ricotta',250,'g'],['Passierte Tomaten',700,'g'],['Mozzarella',125,'g'],['Zwiebel',1,'Stk']],
+ ['Zwiebel [5 Sek./Stufe 5], Hack zugeben, [6 Min./120°C/Linkslauf/Stufe 1]. Aufgetauten, ausgedrückten Spinat und Ricotta unterrühren [20 Sek./Linkslauf/Stufe 3].','Lasagneplatten kurz in heißes Wasser legen, Füllung darauf, aufrollen.','Rollen in eine Form auf die passierten Tomaten legen, mit Mozzarella belegen, 30 Minuten bei 190°C backen.'],
+ ['Zwiebel und Hack braten, Spinat und Ricotta unterrühren.','Lasagneplatten kurz einweichen, füllen und aufrollen.','In eine Form auf die Tomaten legen, mit Mozzarella belegen, 30 Minuten bei 190°C backen.'],
+ fz=1,p=6)
+r('hackreisauflauf','Hack-Reis-Auflauf mit Gemüse',55,'#a85a3a',
+ [['Rinderhack',400,'g'],['Basmatireis',200,'g'],['Zucchini',1,'Stk'],['Paprika',1,'Stk'],['Passierte Tomaten',500,'g'],['Gemüsebrühe',400,'ml'],['Geriebener Käse',100,'g'],['Zwiebel',1,'Stk']],
+ ['Zwiebel [5 Sek./Stufe 5], Hack zugeben, [5 Min./120°C/Linkslauf/Stufe 1].','Reis, Gemüsewürfel, Tomaten und Brühe zugeben, [5 Min./100°C/Linkslauf/Stufe 1].','In eine Form geben, mit Käse bestreuen, abgedeckt 25 Minuten, dann offen 10 Minuten bei 190°C backen.'],
+ ['Zwiebel und Hack anbraten.','Reis, Gemüsewürfel, Tomaten und Brühe zugeben und aufkochen.','In eine Form, mit Käse bestreuen, abgedeckt 25 Minuten, dann offen 10 Minuten bei 190°C backen.'],
+ fz=1)
+r('hacksuesskartoffel','Süßkartoffel-Hack-Pfanne mit Spinat',30,'#d0703a',
+ [['Rinderhack',400,'g'],['Süßkartoffel',600,'g'],['Blattspinat (TK)',300,'g'],['Zwiebel',1,'Stk'],['Feta',100,'g'],['Olivenöl',20,'ml']],
+ None,
+ ['Süßkartoffeln würfeln und in Öl 10 Minuten braten.','Hack und Zwiebel zugeben und krümelig braten.','Spinat zugeben und zusammenfallen lassen, mit zerbröseltem Feta servieren.'],
+ k='Feta sparsam (salzig), Kinderportion vor dem Salzen abnehmen.')
+r('koettbullar','Hackbällchen in Rahmsoße mit Kartoffeln',40,'#9c6a45',
+ [['Rinderhack',500,'g'],['Haferflocken',40,'g'],['Zwiebel',1,'Stk'],['Kartoffeln',900,'g'],['Sahne',200,'ml'],['Gemüsebrühe',200,'ml'],['Erbsen (TK)',200,'g'],['Olivenöl',20,'ml']],
+ ['Kartoffeln mit Wasser in den Mixtopf, Erbsen in den Varoma, [25 Min./Varoma/Stufe 1].','Hack, Haferflocken, gehackte Zwiebel und 3 EL Wasser verkneten, kleine Bällchen formen, in Öl rundum braten.','Sahne und Brühe in die Pfanne geben, 5 Minuten einköcheln lassen.'],
+ ['Kartoffeln kochen, Erbsen garen.','Hack, Haferflocken, gehackte Zwiebel und Wasser verkneten, kleine Bällchen formen und in Öl rundum braten.','Sahne und Brühe zugeben, 5 Minuten einköcheln lassen.'],
+ k='Ohne Ei, die Haferflocken binden. Kinderportion vor dem Salzen abnehmen.',fz=1)
+r('hackzucchini','Gefüllte Zucchini mit Hack und Reis',50,'#7c9a3f',
+ [['Rinderhack',300,'g'],['Zucchini',4,'Stk'],['Basmatireis',100,'g'],['Zwiebel',1,'Stk'],['Passierte Tomaten',500,'g'],['Mozzarella',125,'g']],
+ ['Reis mit 300 g Wasser [12 Min./100°C/Linkslauf/Stufe 1], umfüllen.','Zwiebel [5 Sek./Stufe 5], Hack zugeben, [5 Min./120°C/Linkslauf/Stufe 1], mit Reis mischen.','Zucchini längs halbieren, aushöhlen, füllen, auf die Tomaten in eine Form setzen, mit Mozzarella belegen, 25 Minuten bei 190°C backen.'],
+ ['Reis vorkochen.','Zwiebel und Hack braten, mit Reis und dem gehackten Zucchini-Fruchtfleisch mischen.','Zucchinihälften füllen, auf die Tomaten in eine Form setzen, mit Mozzarella 25 Minuten bei 190°C backen.'])
+r('hackbrokkolinudeln','Hack-Brokkoli-Nudeln in Käsesoße',25,'#8a8a3a',
+ [['Rinderhack',300,'g'],['Nudeln',400,'g'],['Brokkoli',400,'g'],['Milch',400,'ml'],['Geriebener Käse',100,'g'],['Mehl',25,'g'],['Butter',25,'g']],
+ ['Butter, Mehl und Milch in den Mixtopf, [7 Min./90°C/Stufe 3], Käse zugeben, [1 Min./Stufe 3].','Hack in der Pfanne krümelig braten.','Nudeln kochen, Brokkoli die letzten 5 Minuten mitkochen, abgießen, mit Hack und Soße mischen.'],
+ ['Hack krümelig braten.','Nudeln kochen, Brokkoli die letzten 5 Minuten mitkochen.','Butter schmelzen, Mehl einrühren, Milch zugeben, 5 Minuten köcheln, Käse einrühren, alles mischen.'])

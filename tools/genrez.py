@@ -5,11 +5,11 @@ for x in R:
         if z[0]=='Kichererbsen': z[0]='Kichererbsen (Dose)'
 NEW_C={'Obst & Gemüse':'Süßkartoffel,Pastinake,Knollensellerie,Frühlingszwiebeln,Spitzkohl,Blumenkohl,Kohlrabi,Rosenkohl,Rote Bete (vorgegart)',
 'Kühlregal':'Tofu,Gnocchi,Frischkäse,Naturjoghurt,Mozzarella,Ricotta,Magerquark',
-'Trockenware':'Couscous,Bulgur,Milchreis,Haferflocken,Lasagneplatten,Weichweizengrieß,Weizentortillas',
+'Trockenware':'Erdnussmus,Cornflakes (ungezuckert),Couscous,Bulgur,Milchreis,Haferflocken,Lasagneplatten,Weichweizengrieß,Weizentortillas',
 'Konserven':'Kichererbsen (Dose),Cannellinibohnen','Fleisch & Fisch':'Putenbrust',
 'Tiefkühl':'Blattspinat (TK),Seelachsfilet (TK),Garnelen (TK),Beeren (TK)'}
-PK={'Kichererbsen (Dose)':[400,'Dose'],'Cannellinibohnen':[400,'Dose'],'Blattspinat (TK)':[450,'Packung'],'Rosenkohl':[500,'Packung'],'Rote Bete (vorgegart)':[500,'Packung'],'Tofu':[200,'Packung'],'Couscous':[500,'Packung'],'Bulgur':[500,'Packung'],'Milchreis':[500,'Packung'],'Haferflocken':[500,'Packung'],'Gnocchi':[500,'Packung'],'Lasagneplatten':[250,'Packung'],'Weizentortillas':[8,'Packung'],'Frischkäse':[200,'Packung'],'Naturjoghurt':[500,'Becher'],'Mozzarella':[125,'Packung'],'Ricotta':[250,'Becher'],'Magerquark':[500,'Becher'],'Putenbrust':[400,'Packung'],'Seelachsfilet (TK)':[400,'Packung'],'Garnelen (TK)':[250,'Packung'],'Weichweizengrieß':[500,'Packung'],'Beeren (TK)':[300,'Packung'],'Champignons':[250,'Packung']}
-PRP={'Kichererbsen (Dose)':.99,'Cannellinibohnen':.89,'Blattspinat (TK)':1.49,'Rosenkohl':2.49,'Rote Bete (vorgegart)':1.29,'Tofu':1.99,'Couscous':1.49,'Bulgur':1.69,'Milchreis':1.29,'Haferflocken':.79,'Gnocchi':1.49,'Lasagneplatten':1.29,'Weizentortillas':1.69,'Frischkäse':1.19,'Naturjoghurt':.99,'Mozzarella':.89,'Ricotta':1.49,'Magerquark':1.09,'Putenbrust':5.49,'Seelachsfilet (TK)':3.99,'Garnelen (TK)':4.99,'Weichweizengrieß':.79,'Beeren (TK)':2.49,'Champignons':1.69}
+PK={'Erdnussmus':[250,'Glas'],'Cornflakes (ungezuckert)':[375,'Packung'],'Kichererbsen (Dose)':[400,'Dose'],'Cannellinibohnen':[400,'Dose'],'Blattspinat (TK)':[450,'Packung'],'Rosenkohl':[500,'Packung'],'Rote Bete (vorgegart)':[500,'Packung'],'Tofu':[200,'Packung'],'Couscous':[500,'Packung'],'Bulgur':[500,'Packung'],'Milchreis':[500,'Packung'],'Haferflocken':[500,'Packung'],'Gnocchi':[500,'Packung'],'Lasagneplatten':[250,'Packung'],'Weizentortillas':[8,'Packung'],'Frischkäse':[200,'Packung'],'Naturjoghurt':[500,'Becher'],'Mozzarella':[125,'Packung'],'Ricotta':[250,'Becher'],'Magerquark':[500,'Becher'],'Putenbrust':[400,'Packung'],'Seelachsfilet (TK)':[400,'Packung'],'Garnelen (TK)':[250,'Packung'],'Weichweizengrieß':[500,'Packung'],'Beeren (TK)':[300,'Packung'],'Champignons':[250,'Packung']}
+PRP={'Erdnussmus':2.49,'Cornflakes (ungezuckert)':1.99,'Kichererbsen (Dose)':.99,'Cannellinibohnen':.89,'Blattspinat (TK)':1.49,'Rosenkohl':2.49,'Rote Bete (vorgegart)':1.29,'Tofu':1.99,'Couscous':1.49,'Bulgur':1.69,'Milchreis':1.29,'Haferflocken':.79,'Gnocchi':1.49,'Lasagneplatten':1.29,'Weizentortillas':1.69,'Frischkäse':1.19,'Naturjoghurt':.99,'Mozzarella':.89,'Ricotta':1.49,'Magerquark':1.09,'Putenbrust':5.49,'Seelachsfilet (TK)':3.99,'Garnelen (TK)':4.99,'Weichweizengrieß':.79,'Beeren (TK)':2.49,'Champignons':1.69}
 PRS={'Pastinake':.45,'Knollensellerie':1.49,'Frühlingszwiebeln':.79,'Spitzkohl':1.49,'Blumenkohl':1.99,'Kohlrabi':.89,'Äpfel':.35,'Salat':.99}
 PRK={'Süßkartoffel':2.99}
 SZ={'Pastinake':[10,11,12,1,2,3],'Knollensellerie':[9,10,11,12,1,2,3],'Spitzkohl':[5,6,7,8,9,10,11],'Blumenkohl':[6,7,8,9,10],'Kohlrabi':[5,6,7,8,9,10],'Rosenkohl':[10,11,12,1,2],'Frühlingszwiebeln':[4,5,6,7,8,9,10],'Äpfel':[8,9,10,11,12,1,2,3,4]}
@@ -24,7 +24,7 @@ def rec(x):
 s=open('app/index.html',encoding='utf8').read()
 i=s.find('const R=[');j=s.find('\n];',i)
 # existing names to avoid dup
-s=s[:j]+',\n// 60 weitere Rezepte (09.12.)\n'+',\n'.join(rec(x) for x in R)+s[j:]
+s=s[:j]+',\n// weitere Rezepte (09.12.)\n'+',\n'.join(rec(x) for x in R)+s[j:]
 # categories
 a="cg('Backen','Backpulver');"
 assert a in s
