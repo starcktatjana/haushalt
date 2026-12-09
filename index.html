@@ -106,6 +106,10 @@ ul.simp{padding-left:20px}ul.simp li{margin:6px 0}
 #auth{position:fixed;inset:0;z-index:50;background:var(--bg);overflow:auto;padding:calc(24px + env(safe-area-inset-top)) 20px 40px}
 #auth .in{max-width:420px;margin:0 auto}#auth h1{font-size:34px;margin:8px 0 4px;color:var(--tom)}#auth label{display:block;font-weight:700;margin:14px 0 4px}
 #auth .err{color:var(--tom);font-weight:700;min-height:1.4em;margin-top:10px}.mono{font-family:ui-monospace,Menlo,monospace;font-size:14px;word-break:break-all;background:var(--card);border-radius:10px;padding:8px 10px;display:block;margin:6px 0}
+.panel{max-height:78vh;max-height:78dvh;padding-top:0}
+.phead{position:sticky;top:0;z-index:2;background:var(--bg);margin:0 -18px;padding:8px 18px 4px;display:flex;justify-content:center;align-items:center;min-height:52px}
+.phead .grab{margin:0}
+.xclose{position:absolute;right:12px;top:6px;width:40px;height:40px;border-radius:20px;border:0;background:var(--card);color:var(--ink);display:grid;place-items:center;cursor:pointer}
 </style>
 </head>
 <body>
@@ -128,7 +132,7 @@ ul.simp{padding-left:20px}ul.simp li{margin:6px 0}
 <button data-tab="todo"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M8 12l3 3 5-6"/></svg>To-dos<span class="badge" id="tbdg" hidden></span></button>
 <button data-tab="einkauf"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h3l2 11h11l2-8H7"/><circle cx="10" cy="19.5" r="1.5"/><circle cx="17" cy="19.5" r="1.5"/></svg>Einkauf<span class="badge" id="bdg" hidden></span></button>
 </nav>
-<div class="sheet" id="sheet" hidden><div class="scrim" data-a="close"></div><div class="panel" role="dialog" aria-modal="true"><div class="grab"></div><div id="sb"></div></div></div>
+<div class="sheet" id="sheet" hidden><div class="scrim" data-a="close"></div><div class="panel" role="dialog" aria-modal="true"><div class="phead"><div class="grab"></div><button class="xclose" data-a="close" aria-label="Schließen"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div><div id="sb"></div></div></div>
 <div class="cm" id="cm" hidden role="dialog" aria-modal="true" aria-label="Kochmodus"></div>
 <div class="toast" id="toast" hidden><span id="tt"></span><button data-a="undo">Rückgängig</button></div>
 <script>
