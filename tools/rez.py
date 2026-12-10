@@ -388,3 +388,86 @@ r('hackbrokkolinudeln','Hack-Brokkoli-Nudeln in Käsesoße',25,'#8a8a3a',
  [['Rinderhack',300,'g'],['Nudeln',400,'g'],['Brokkoli',400,'g'],['Milch',400,'ml'],['Geriebener Käse',100,'g'],['Mehl',25,'g'],['Butter',25,'g']],
  ['Butter, Mehl und Milch in den Mixtopf, [7 Min./90°C/Stufe 3], Käse zugeben, [1 Min./Stufe 3].','Hack in der Pfanne krümelig braten.','Nudeln kochen, Brokkoli die letzten 5 Minuten mitkochen, abgießen, mit Hack und Soße mischen.'],
  ['Hack krümelig braten.','Nudeln kochen, Brokkoli die letzten 5 Minuten mitkochen.','Butter schmelzen, Mehl einrühren, Milch zugeben, 5 Minuten köcheln, Käse einrühren, alles mischen.'])
+# ---------- 10.12.: Rezepte aus Tatjanas Instagram-Screenshots ----------
+r('champignonpasta','Cremige Champignon-Pasta aus einem Topf',25,'#9a7b5a',
+ [['Champignons',250,'g'],['Zwiebel',1,'Stk'],['Knoblauch',2,'Zehe'],['Nudeln',300,'g'],['Gemüsebrühe',700,'ml'],['Sahne',200,'ml'],['Parmesan',40,'g'],['Butter',15,'g']],
+ None,
+ ['Champignons in Scheiben schneiden und in Butter goldbraun braten.','Rote Zwiebel und Knoblauch fein würfeln und kurz mitbraten.','Brühe angießen, Vollkornnudeln zugeben und mit Deckel bei mittlerer Hitze garen, bis die Nudeln fast fertig sind. Ab und zu umrühren.','Sahne und Parmesan einrühren, kurz cremig einköcheln lassen, mit Pfeffer, Salz und etwas Petersilie abschmecken.'],
+ k='Kinderportion vor dem Salzen abnehmen, salzarme Brühe nehmen (im Original Rinderbrühe).')
+r('pilzorzo','Pilz-Orzo-Topf',30,'#a88b62',
+ [['Orzo',300,'g'],['Champignons',400,'g'],['Zwiebel',1,'Stk'],['Knoblauch',2,'Zehe'],['Gemüsebrühe',750,'ml'],['Sahne',150,'ml'],['Parmesan',50,'g'],['Olivenöl',15,'ml']],
+ None,
+ ['Champignons in Scheiben in Öl kräftig anbraten.','Zwiebel und Knoblauch fein würfeln, 2 Minuten mitdünsten.','Orzo und 1 TL Thymian zugeben, kurz anrösten.','Brühe angießen und 10–12 Minuten offen köcheln, dabei öfter rühren, damit nichts ansetzt.','Sahne einrühren, 2–3 Minuten weiterköcheln, vom Herd nehmen, Parmesan unterrühren und mit Petersilie bestreuen.'])
+r('paprikahaehnchenofen','Paprika-Rahm-Hähnchen aus dem Ofen',50,'#c94a2e',
+ [['Hähnchenbrust',600,'g'],['Paprika',4,'Stk'],['Zwiebel',1,'Stk'],['Knoblauch',1,'Zehe'],['Olivenöl',15,'ml'],['Tomatenmark',30,'g'],['Sahne',500,'ml'],['Crème fraîche',200,'g']],
+ None,
+ ['Ofen auf 200°C vorheizen. Hähnchenbrustfilets in eine Auflaufform legen, Spitzpaprika in Streifen darum verteilen.','Zwiebel und Knoblauch würfeln, in Öl glasig dünsten, Tomatenmark kurz mitrösten.','Sahne und Crème fraîche einrühren, mit 2 EL Paprika edelsüß, italienischen Kräutern, Salz, Pfeffer und nach Wunsch etwas Cayenne würzen.','Soße über Hähnchen und Paprika gießen und 30–40 Minuten backen, bis das Fleisch durch ist. Dazu passen Reis oder Nudeln.'],
+ k='Kinderportion ohne Cayenne und vor dem Salzen abnehmen.')
+r('orzohaehnchenkaiser','Orzo-Pfanne mit Hähnchen und Kaisergemüse',30,'#d39a3e',
+ [['Hähnchenbrust',500,'g'],['Orzo',400,'g'],['Kaisergemüse (TK)',300,'g'],['Zwiebel',1,'Stk'],['Sahne',200,'ml'],['Gemüsebrühe',600,'ml'],['Senf',15,'g'],['Olivenöl',15,'ml']],
+ None,
+ ['Hähnchen in Streifen schneiden, in Öl rundum anbraten, mit Paprika, Pfeffer und etwas Salz würzen und herausnehmen.','Zwiebel würfeln und mit dem Kaisergemüse in der Pfanne 3–4 Minuten anbraten, Senf einrühren.','Orzo, Sahne und Brühe zugeben, das Hähnchen zurück in die Pfanne geben.','Mit Deckel etwa 12 Minuten leise köcheln, zwischendurch umrühren, bis der Orzo weich ist.'],
+ k='Kinderportion vor dem Salzen abnehmen, salzarme Brühe nehmen (im Original Rinderbrühe).')
+r('bratensauce','Braune Bratensoße',20,'#6b4226',
+ [['Butter',30,'g'],['Zwiebel',1,'Stk'],['Mehl',20,'g'],['Gemüsebrühe',500,'ml'],['Tomatenmark',10,'g']],
+ None,
+ ['Kleine Zwiebel fein würfeln und in Butter goldbraun anbraten.','Mehl darüberstäuben und unter Rühren hellbraun rösten, Tomatenmark kurz mitrösten.','Nach Wunsch mit einem Schuss Rotwein ablöschen, dann nach und nach die Brühe einrühren, damit keine Klümpchen entstehen.','10 Minuten leise köcheln lassen, nach Wunsch durch ein Sieb geben und mit Pfeffer und etwas Salz abschmecken.'],
+ k='Mit salzarmer Brühe und ohne Rotwein auch fürs Kind.',sa=1,fx=1,p=4)
+r('pfefferrahmhaehnchen','Hähnchen in Pfeffer-Sahnesoße mit Nudeln',30,'#b98a52',
+ [['Hähnchenbrust',400,'g'],['Nudeln',300,'g'],['Sahne',250,'ml'],['Gemüsebrühe',100,'ml'],['Zwiebel',1,'Stk'],['Knoblauch',2,'Zehe'],['Olivenöl',15,'ml']],
+ None,
+ ['Penne in Salzwasser bissfest kochen.','Hähnchen in Stücke schneiden, mit 1 TL Paprika würzen und in Öl goldbraun braten, herausnehmen.','Zwiebel und Knoblauch würfeln, in der Pfanne andünsten, mit Brühe ablöschen.','Sahne und ½–1 TL frisch gemahlenen Pfeffer einrühren, kurz einköcheln, Hähnchen und Nudeln untermischen, mit Petersilie servieren.'],
+ k='Kinderportion vor dem Pfeffern und Salzen abnehmen.')
+r('weisskohlhack','Weißkohl-Hack-Pfanne',30,'#8a9a5b',
+ [['Weißkohl',1,'Stk'],['Rinderhack',500,'g'],['Zwiebel',1,'Stk'],['Tomatenmark',60,'g'],['Gemüsebrühe',500,'ml'],['Crème fraîche',200,'g'],['Olivenöl',20,'ml']],
+ None,
+ ['Weißkohl vierteln, Strunk entfernen und den Kohl in feine Streifen schneiden.','Zwiebel würfeln, mit dem Hack in Öl krümelig braten.','Tomatenmark, 1 TL Paprika und 1 TL Zucker kurz mitrösten.','Kohl und Brühe zugeben und zugedeckt 15–20 Minuten schmoren, bis der Kohl weich ist.','Crème fraîche oder Schmand einrühren, abschmecken. Dazu passt Kartoffelbrei.'],
+ eo=1)
+r('vinaigrette','Vinaigrette (Grundrezept)',5,'#b5a03a',
+ [['Olivenöl',60,'ml'],['Weißweinessig',30,'ml']],
+ None,
+ ['Öl und Essig im Verhältnis 2 zu 1 mischen, statt Essig geht auch Zitronensaft.','Mit Salz, Pfeffer und frischen oder getrockneten Kräutern abschmecken und kräftig verquirlen.','Varianten: etwas Fruchtsaft dazu, oder 1 TL Honig und 1 TL Senf für eine Honig-Senf-Vinaigrette.'],
+ k='Fürs Kind ohne Salz anmachen. Honig erst ab dem 1. Geburtstag, also ok.',sa=1,fx=1,p=4)
+r('italiandressing','Italian Dressing',5,'#7a9a3a',
+ [['Olivenöl',60,'ml'],['Rotweinessig',30,'ml'],['Senf',5,'g'],['Knoblauch',1,'Zehe']],
+ None,
+ ['Knoblauch fein pressen.','Mit Rotweinessig, mildem Senf und italienischen Kräutern verrühren.','Olivenöl langsam unterschlagen, mit Pfeffer und wenig Salz abschmecken.'],
+ k='Fürs Kind ohne Salz, Knoblauch nur wenig.',sa=1,fx=1,p=4)
+r('frenchdressing','French Dressing',10,'#e0c46a',
+ [['Eier',1,'Stk'],['Weißweinessig',30,'ml'],['Knoblauch',1,'Zehe'],['Senf',5,'g'],['Rapsöl',100,'ml'],['Sahne',20,'ml'],['Gemüsebrühe',30,'ml']],
+ None,
+ ['Eigelb vom Eiweiß trennen. Eigelb mit Essig, gepresstem Knoblauch und Senf verrühren.','Öl in dünnem Strahl unter ständigem Rühren zugeben, bis es cremig wird.','Mit etwas Sahne und Brühe glatt rühren und mit Pfeffer abschmecken.'],
+ k='Enthält rohes Eigelb, nicht fürs Kind.',sa=1,fx=1,p=4)
+r('joghurtdressing','Joghurt-Zitronen-Dressing',5,'#e8e2c0',
+ [['Naturjoghurt',150,'g'],['Zitrone',1,'Stk']],
+ None,
+ ['Saft einer Zitrone mit einem kleinen Becher Naturjoghurt glatt rühren.','Mit Pfeffer, wenig Salz und nach Wunsch frischen Kräutern abschmecken.'],
+ k='Fürs Kind ohne Salz gut geeignet.',sa=1,fx=1,p=4)
+r('americandressing','American Dressing mit Tomate und Orange',25,'#d8603a',
+ [['Zwiebel',1,'Stk'],['Knoblauch',2,'Zehe'],['Paprika',1,'Stk'],['Tomaten',6,'Stk'],['Tomatenmark',15,'g'],['Naturjoghurt',50,'g'],['Orange',1,'Stk'],['Leinöl',10,'ml'],['Apfelessig',20,'ml'],['Senf',15,'g']],
+ None,
+ ['Zwiebel, Knoblauch, Spitzpaprika und Tomaten klein würfeln und in einer Pfanne ohne viel Fett weich dünsten.','Tomatenmark kurz mitrösten, mit etwas Fruchtessig ablöschen und abkühlen lassen.','Joghurt mit Orangenschale und -saft, Leinöl, restlichem Essig, körnigem Senf und Schnittlauch verrühren.','Beides vermischen, abschmecken und mit Dill bestreuen.'],
+ k='Fürs Kind ohne Salz anmachen.',sa=1,fx=1,p=2)
+r('salatsauce','Cremige Salatsoße auf Vorrat',20,'#efe6c8',
+ [['Heller Balsamico',220,'ml'],['Zucker',50,'g'],['Gemüsebrühe',750,'ml'],['Schmand',220,'g'],['Naturjoghurt',350,'g'],['Senf',70,'g'],['Rapsöl',250,'ml']],
+ None,
+ ['Balsamico, 300 ml Wasser, Zucker, 15 g Salz und gekörnte Brühe aufkochen und 5–10 Minuten köcheln, dann ganz abkühlen lassen.','Saure Sahne oder Schmand, Joghurt, Senf, Öl, ¼ TL Pfeffer und Salatkräuter zugeben und mit dem Pürierstab cremig mixen.','In saubere Flaschen füllen und im Kühlschrank aufbewahren, vor Gebrauch schütteln.'],
+ k='Recht salzig, fürs Kind nur sehr sparsam.',sa=1,fx=1,p=20)
+r('himbeerkaesekuchen','Himbeer-Käsekuchen (leicht)',75,'#d9567a',
+ [['Magerquark',500,'g'],['Frischkäse',200,'g'],['Sahne',100,'ml'],['Rapsöl',50,'ml'],['Zucker',100,'g'],['Vanillepuddingpulver',1,'Päckchen'],['Eier',2,'Stk'],['Beeren (TK)',150,'g']],
+ ['Ofen auf 180°C Umluft vorheizen, eine 20er Springform mit Backpapier auslegen.','Quark, Frischkäse, Sahne, Öl, Erythrit oder Zucker, Puddingpulver, Eier und nach Wunsch etwas Vanille in den Mixtopf geben, [40 Sek./Stufe 4,5].','Masse in die Form füllen und die gefrorenen Himbeeren darauf verteilen.','Etwa 60 Minuten backen, bei leicht geöffneter Tür im Ofen abkühlen lassen und über Nacht in den Kühlschrank stellen.'],
+ ['Ofen auf 180°C Umluft vorheizen, eine 20er Springform mit Backpapier auslegen.','Alle Zutaten außer den Himbeeren mit dem Handrührgerät glatt rühren.','In die Form füllen, Himbeeren darauf verteilen und etwa 60 Minuten backen.','Im Ofen abkühlen lassen und über Nacht kühlen.'],
+ k='Ei ist lange durchgebacken, also ok. Fürs Kind mit wenig Zucker statt Erythrit.',sw=1,eb=1,fx=1,p=12)
+r('spitzkohlreis','One-Pot-Spitzkohl-Reispfanne',35,'#9ab85a',
+ [['Zwiebel',1,'Stk'],['Olivenöl',20,'ml'],['Spitzkohl',1,'Stk'],['Basmatireis',250,'g'],['Tomatenmark',15,'g'],['Gemüsebrühe',800,'ml'],['Crème fraîche',100,'g'],['Frühlingszwiebeln',1,'Bund']],
+ None,
+ ['Zwiebel würfeln und in Öl glasig dünsten.','Spitzkohl in Streifen zugeben und 5 Minuten mitbraten.','Reis und Tomatenmark kurz mitrösten, mit Paprika edelsüß und etwas Kümmel würzen.','700–850 ml Brühe angießen und zugedeckt etwa 20 Minuten köcheln, bis der Reis weich ist. Nach Wunsch Crème fraîche unterrühren und mit Frühlingszwiebeln bestreuen.'])
+r('hackspaghetti','Cremige Hackfleisch-Spaghetti',15,'#b84a32',
+ [['Spaghetti',300,'g'],['Rinderhack',500,'g'],['Zwiebel',1,'Stk'],['Knoblauch',2,'Zehe'],['Tomatenmark',30,'g'],['Sahne',200,'ml'],['Parmesan',60,'g'],['Olivenöl',15,'ml']],
+ None,
+ ['Spaghetti kochen, 2 Kellen Nudelwasser aufheben.','Hack in Öl krümelig braten, Zwiebel und Knoblauch fein gewürfelt mitbraten.','Tomatenmark kurz mitrösten, mit Basilikum, Thymian, Oregano und Paprika würzen.','Sahne und Nudelwasser zugeben, Parmesan einrühren und die Spaghetti darin schwenken.'])
+r('reishaehnchenpesto','Reis-Hähnchen-Pesto-Auflauf',55,'#c8533a',
+ [['Basmatireis',200,'g'],['Brokkoli',200,'g'],['Hähnchenbrust',450,'g'],['Cherrytomaten',300,'g'],['Pesto',50,'g'],['Gemüsebrühe',430,'ml'],['Geriebener Käse',150,'g']],
+ None,
+ ['Ofen auf 190°C Ober-/Unterhitze vorheizen.','Ungekochten Reis in eine Auflaufform geben, Brokkoliröschen, Hähnchenwürfel und Cherrytomaten darauf verteilen.','Pesto mit der heißen Brühe verrühren, mit Paprika und Pfeffer würzen und darübergießen.','Mit Alufolie abdecken und etwa 45 Minuten backen. Folie abnehmen, Käse darüberstreuen und 5 Minuten offen überbacken.'],
+ k='Kinderportion: salzarme Brühe nehmen, Pesto ist salzig, also sparsam.',p=3)
