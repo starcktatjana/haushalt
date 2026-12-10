@@ -471,3 +471,8 @@ r('reishaehnchenpesto','Reis-Hähnchen-Pesto-Auflauf',55,'#c8533a',
  None,
  ['Ofen auf 190°C Ober-/Unterhitze vorheizen.','Ungekochten Reis in eine Auflaufform geben, Brokkoliröschen, Hähnchenwürfel und Cherrytomaten darauf verteilen.','Pesto mit der heißen Brühe verrühren, mit Paprika und Pfeffer würzen und darübergießen.','Mit Alufolie abdecken und etwa 45 Minuten backen. Folie abnehmen, Käse darüberstreuen und 5 Minuten offen überbacken.'],
  k='Kinderportion: salzarme Brühe nehmen, Pesto ist salzig, also sparsam.',p=3)
+r('huehnersuppebuchstaben','Hühnersuppe mit Buchstabennudeln',45,'#e3b04b',
+ [['Hähnchenbrust',400,'g'],['Staudensellerie',3,'Stange'],['Karotte',3,'Stk'],['Zwiebel',1,'Stk'],['Knoblauch',1,'Zehe'],['Mehl',20,'g'],['Butter',30,'g'],['Gemüsebrühe',1500,'ml'],['Sahne',200,'ml'],['Suppennudeln',80,'g']],
+ None,
+ ['Sellerie und Möhren klein schneiden, Zwiebel und Knoblauch fein würfeln.','Butter in einem großen Topf erhitzen, Zwiebel und Knoblauch andünsten, dann Sellerie und Möhren zugeben und 5 Minuten mitbraten.','1 TL Thymian, Pfeffer und Mehl darübergeben und unter Rühren kurz anrösten.','Brühe angießen, die ganzen Hähnchenbrüste, 1 Lorbeerblatt und, falls vorhanden, ein Stück Parmesanrinde zugeben und 25 Minuten köcheln.','Hähnchen herausnehmen, mit zwei Gabeln zerzupfen und zurück in den Topf geben. Lorbeer und Rinde entfernen.','Eine Tasse Buchstabennudeln zugeben und etwa 10 Minuten garen. Sahne (oder eine Tasse Milch) und gehackte Petersilie einrühren, kurz ziehen lassen und abschmecken.'],
+ k='Kinderportion vor dem Salzen abnehmen, salzarme Brühe nehmen. Buchstabennudeln mögen Kinder gern.',fz=1)
